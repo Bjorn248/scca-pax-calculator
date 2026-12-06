@@ -61,7 +61,7 @@ const PAXIndex = {
  * @param {Array} keyArray is an array of key names
  * @param {Array} valueArray is an array of values
  */
-function setState(keyArray, valueArray) { // eslint-disable-line no-unused-vars
+function setState(keyArray, valueArray) {
   for (let i = 0; i < keyArray.length; i++) {
     sessionStorage.setItem(keyArray[i], valueArray[i]);
   }
