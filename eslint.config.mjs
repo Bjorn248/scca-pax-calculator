@@ -74,15 +74,12 @@ export default [
       "@stylistic/keyword-spacing": "error",
       "@stylistic/linebreak-style": "error",
       // list-style replaces array-bracket-spacing and object-curly-spacing.
-      // It does not permit spaces inside [] and {} on one line.
-      // In a multi-line [] or {}, each item must have its own line.
-      // Google had no rule for (). Also, list-style rejects "call(a,\n    b)",
-      // which the indent rule permits. Thus, () is off.
+      // It does not permit spaces inside (), [], and {} on one line.
+      // In a multi-line (), [], or {}, each item must have its own line.
       "@stylistic/list-style": ["error", {
         singleLine: {spacing: "never"},
         overrides: {
           "{}": {singleLine: {spacing: "never"}},
-          "()": "off",
         },
       }],
       "@stylistic/max-len": ["error", {code: 120}],
