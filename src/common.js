@@ -1,11 +1,11 @@
 // This file is generated, manual edits will be lost
 
 const PAXIndex = {
-  "*ASP": "0.852",
-  "*BP": "0.875",
-  "*BSP": "0.856",
-  "*SM": "0.870",
-  "*SSM": "0.878",
+  "ASP": "0.852",
+  "BP": "0.875",
+  "BSP": "0.856",
+  "SM": "0.870",
+  "SSM": "0.878",
   "AM": "1.000",
   "AS": "0.833",
   "AST(STR)": "0.836",
